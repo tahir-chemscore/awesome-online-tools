@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free eBay fee and profit calculator covering final value fees, promoted listings, shipping and net profit; no sign-up. Disclosure: I own SellerFees.store.",
+    "featured": false,
+    "name": "SellerFees eBay Fee Calculator",
+    "pricing": "Free",
+    "url": "https://sellerfees.store/ebay-fee-calculator/"
   }
 ]

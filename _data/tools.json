@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "Paycheck Calculator by State",
+    "url": "https://paycheckcalculatorstates.com/",
+    "description": "Free paycheck and take-home pay calculator for all 50 US states with 2027 federal and state tax, FICA, pre-tax deductions and hourly wage tools.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
